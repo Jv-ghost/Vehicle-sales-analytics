@@ -201,9 +201,11 @@ http://localhost:10000
 
 ## ☁️ Deploy
 
-Plataforma de hospedagem: Render.
+A aplicação está hospedada na plataforma Render e disponível publicamente.
 
-Link da aplicação: pendente de publicação.
+🌐 [Acessar aplicação](https://vehicle-sales-analytics.onrender.com)
+
+A aplicação utiliza uma instância gratuita, podendo apresentar uma demora inicial no carregamento após períodos de inatividade.
 
 ## ⚠️ Limitações
 
